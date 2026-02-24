@@ -13,7 +13,7 @@ Bu proje, Web Tasarımı ve Programlama dersi kapsamında geliştirilen, semanti
 
 ## 👤 Öğrenci Bilgileri
 - **Ad Soyad:** Ela Seyitali
-- **Öğrenci No:** [Numaranızı Buraya Yazabilirsiniz]
+- **Öğrenci No:** [230541604]
 - **Ders:** Web Tasarımı ve Programlama
 
 ## ⚙️ Kurulum ve Çalıştırma

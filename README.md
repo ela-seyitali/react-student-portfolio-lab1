@@ -16,3 +16,5 @@ npm run dev
 - Ad Soyad
 - Öğrenci Numarası
 - Üniversite Bilgisi
+## Not
+Bu proje ders kapsamında hazırlanmıştır.

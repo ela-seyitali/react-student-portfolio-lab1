@@ -2,7 +2,7 @@ import React from 'react';
 
 const Navbar = () => {
     return (
-        <nav className="navbar">
+        <nav className="navbar" aria-label="Ana navigasyon">
             <div className="nav-logo">ES<span>.</span></div>
             <ul className="nav-links">
                 <li><a href="#about">Hakkımda</a></li>

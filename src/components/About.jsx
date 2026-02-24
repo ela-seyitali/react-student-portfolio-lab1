@@ -8,7 +8,12 @@ const About = () => {
                 <h2 className="section-title">Hakkımda</h2>
             </div>
             <div className="about-content">
+                <figure className="profile-figure">
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Ela" alt="Ela Seyitali'nin profesyonel vesikalık fotoğrafı" />
+                    <figcaption>Ela Seyitali</figcaption>
+                </figure>
                 <p>
+
                     Teknolojiye olan tutkum, karmaşık sorunlara basit ve zarif çözümler bulma isteğimden besleniyor.
                     Sürekli öğrenen ve kendini geliştiren bir mühendis adayı olarak, en güncel teknolojilerle
                     projeler üretiyorum.

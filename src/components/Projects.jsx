@@ -30,7 +30,10 @@ const Projects = () => {
             </div>
             <div className="projects-grid">
                 {projectList.map((project, index) => (
-                    <div key={index} className="project-card glass">
+                    <article key={index} className="project-card glass">
+                        <figure className="project-thumbnail">
+                            <img src={`https://picsum.photos/seed/${index + 20}/400/250`} alt={`${project.title} projesinin ekran görüntüsü`} />
+                        </figure>
                         <div className="project-info">
                             <h3>{project.title}</h3>
                             <p>{project.description}</p>
@@ -38,10 +41,11 @@ const Projects = () => {
                                 {project.tags.map(tag => <span key={tag}>{tag}</span>)}
                             </div>
                         </div>
-                        <a href={project.link} className="project-link">→</a>
-                    </div>
+                        <a href={project.link} className="project-link" aria-label={`${project.title} projesini görüntüle`}>→</a>
+                    </article>
                 ))}
             </div>
+
         </section>
     );
 };

@@ -3,49 +3,40 @@ import React from 'react';
 const Projects = () => {
     const projectList = [
         {
-            title: "AI Chat Assistant",
-            description: "A real-time AI companion built with React and advanced LLMs.",
-            tags: ["React", "NLP", "Socket.io"],
-            link: "#"
+            title: "E-Ticaret Sitesi",
+            description: "React ve Node.js ile geliştirilmiş tam kapsamlı bir e-ticaret uygulaması.",
+            tags: ["React", "Node.js", "MongoDB"],
+            image: "https://picsum.photos/seed/project1/400/250"
         },
         {
-            title: "FinTech Dashboard",
-            description: "Comprehensive financial analytics platform with beautiful charts.",
-            tags: ["Next.js", "D3.js", "Tailwind"],
-            link: "#"
+            title: "Blog Uygulaması",
+            description: "Kişisel blog platformu. Markdown destekli yazı editörü.",
+            tags: ["TypeScript", "Next.js"],
+            image: "https://picsum.photos/seed/project2/400/250"
         },
         {
-            title: "Social Media Platform",
-            description: "Modern social engine with real-time updates and media sharing.",
-            tags: ["TypeScript", "Firebase", "React"],
-            link: "#"
+            title: "Hava Durumu",
+            description: "OpenWeather API ile anlık hava durumu bilgisi.",
+            tags: ["JavaScript", "API"],
+            image: "https://picsum.photos/seed/project3/400/250"
         }
     ];
 
     return (
-        <section id="projects" className="section">
-            <div className="section-header">
-                <span className="section-tag">/ 02</span>
-                <h2 className="section-title">En Son Çalışmalar</h2>
-            </div>
-            <div className="projects-grid">
+        <section id="projects">
+            <h2>Projelerim</h2>
+            <div className="project-grid">
                 {projectList.map((project, index) => (
-                    <article key={index} className="project-card glass">
-                        <figure className="project-thumbnail">
-                            <img src={`https://picsum.photos/seed/${index + 20}/400/250`} alt={`${project.title} projesinin ekran görüntüsü`} />
-                        </figure>
-                        <div className="project-info">
-                            <h3>{project.title}</h3>
-                            <p>{project.description}</p>
-                            <div className="project-tags">
-                                {project.tags.map(tag => <span key={tag}>{tag}</span>)}
-                            </div>
-                        </div>
-                        <a href={project.link} className="project-link" aria-label={`${project.title} projesini görüntüle`}>→</a>
+                    <article key={index} className="project-card">
+                        <img src={project.image} alt={`${project.title} ekran görüntüsü`} />
+                        <h3>{project.title}</h3>
+                        <p>{project.description}</p>
+                        <ul className="skill-tags">
+                            {project.tags.map(tag => <li key={tag}>{tag}</li>)}
+                        </ul>
                     </article>
                 ))}
             </div>
-
         </section>
     );
 };

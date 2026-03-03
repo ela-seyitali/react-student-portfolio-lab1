@@ -2,7 +2,7 @@ import React from 'react';
 
 const Header = () => {
     return (
-        <header className="hero">
+        <section className="hero">
             <div className="hero-content">
                 <h2 className="hero-subtitle">Merhaba, Ben</h2>
                 <h1 className="hero-title">Ela Seyit Ali</h1>
@@ -15,8 +15,7 @@ const Header = () => {
                     <a href="#contact" className="btn-secondary">İletişime Geç</a>
                 </div>
             </div>
-            <div className="hero-blob"></div>
-        </header>
+        </section>
     );
 };
 

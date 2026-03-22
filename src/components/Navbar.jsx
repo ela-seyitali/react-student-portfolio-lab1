@@ -21,10 +21,13 @@ const Navbar = () => {
 
     return (
         <nav className={cn(
-            "fixed top-0 left-0 right-0 z-[100] transition-all duration-500 px-6 py-6",
-            scrolled ? "bg-dark/60 backdrop-blur-xl border-b border-white/5 py-4" : "bg-transparent"
+            "fixed top-4 left-0 right-0 z-[100] transition-all duration-700 px-6",
+            scrolled ? "top-2" : "top-4"
         )}>
-            <div className="max-w-7xl mx-auto flex items-center justify-between">
+            <div className={cn(
+                "max-w-7xl mx-auto flex items-center justify-between px-8 py-4 transition-all duration-700",
+                scrolled ? "glass-premium rounded-3xl" : "bg-transparent"
+            )}>
                 <motion.a
                     href="#"
                     className="flex items-center gap-4 group"

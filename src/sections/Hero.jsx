@@ -97,14 +97,24 @@ const Hero = () => {
                         </p>
 
                         <div className="flex flex-wrap items-center justify-center gap-6">
-                            <a href="#projects" className="btn-neon group flex items-center gap-3 !px-10 !py-4 text-lg">
+                            <motion.a
+                                whileHover={{ scale: 1.05 }}
+                                whileTap={{ scale: 0.95 }}
+                                href="#projects"
+                                className="btn-neon group flex items-center gap-3 !px-12 !py-5 text-lg"
+                            >
                                 Explore My Work
                                 <ArrowDown className="w-5 h-5 group-hover:translate-y-1 transition-transform" />
-                            </a>
-                            <a href="#" className="flex items-center gap-3 px-10 py-4 rounded-full font-bold border border-white/10 bg-white/5 hover:bg-white/10 hover:border-white/20 transition-all text-lg group">
-                                <FileText className="w-6 h-6 group-hover:scale-110 transition-transform" />
+                            </motion.a>
+                            <motion.a
+                                whileHover={{ scale: 1.05 }}
+                                whileTap={{ scale: 0.95 }}
+                                href="#"
+                                className="flex items-center gap-3 px-12 py-5 rounded-full font-bold border border-white/10 glass-premium hover:border-primary/50 transition-all text-lg group"
+                            >
+                                <FileText className="w-6 h-6 group-hover:scale-110 transition-transform text-primary" />
                                 Download CV
-                            </a>
+                            </motion.a>
                         </div>
 
                         {/* Social Stats/Links */}

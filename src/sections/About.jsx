@@ -45,7 +45,7 @@ const About = () => {
                                     { icon: Brain, title: "Intelligence", desc: "Self-learning adaptive systems." },
                                     { icon: Users, title: "Collaboration", desc: "Thriving in team environments." }
                                 ].map((item, i) => (
-                                    <div key={i} className="p-4 rounded-xl glass border-white/5 flex gap-4">
+                                    <div key={i} className="p-4 rounded-xl glass-premium flex gap-4 transition-all hover:scale-105">
                                         <item.icon className="w-6 h-6 text-primary shrink-0" />
                                         <div>
                                             <h4 className="text-white font-bold text-sm">{item.title}</h4>
@@ -89,7 +89,7 @@ const About = () => {
                             initial={{ opacity: 0, scale: 0.95 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
-                            className="bg-dark-surface/50 backdrop-blur-xl p-8 md:p-12 rounded-[2rem] border border-white/10 shadow-2xl"
+                            className="glass-premium p-8 md:p-12 rounded-[2rem] shadow-2xl"
                         >
                             <h3 className="text-2xl font-bold mb-10 flex items-center gap-3">
                                 <Cpu className="text-secondary" />

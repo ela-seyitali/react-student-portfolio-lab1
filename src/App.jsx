@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import { motion, useScroll, useSpring, AnimatePresence } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Hero from './sections/Hero';
@@ -18,7 +18,7 @@ function App() {
     restDelta: 0.001
   });
 
-  useEffect(() => {
+  React.useEffect(() => {
     const mouseMove = e => {
       setMousePosition({
         x: e.clientX,

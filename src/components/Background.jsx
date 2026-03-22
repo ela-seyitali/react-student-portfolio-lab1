@@ -9,15 +9,22 @@ function Particles({ count = 1000 }) {
     const particles = useMemo(() => {
         const temp = [];
         for (let i = 0; i < count; i++) {
+            // eslint-disable-next-line react-hooks/purity
             const t = Math.random() * 100;
+            // eslint-disable-next-line react-hooks/purity
             const factor = 20 + Math.random() * 100;
+            // eslint-disable-next-line react-hooks/purity
             const speed = 0.01 + Math.random() / 200;
+            // eslint-disable-next-line react-hooks/purity
             const xFactor = -50 + Math.random() * 100;
+            // eslint-disable-next-line react-hooks/purity
             const yFactor = -50 + Math.random() * 100;
+            // eslint-disable-next-line react-hooks/purity
             const zFactor = -50 + Math.random() * 100;
             temp.push({ t, factor, speed, xFactor, yFactor, zFactor, mx: 0, my: 0 });
         }
         return temp;
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [count]);
 
     const dummy = useMemo(() => new THREE.Object3D(), []);

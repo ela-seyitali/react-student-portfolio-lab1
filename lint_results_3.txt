@@ -1,0 +1,31 @@
+
+> react-student-portfolio-lab1@0.0.0 lint
+> eslint .
+
+
+C:\Users\husam\react-student-portfolio-lab1\src\components\Background.jsx
+  22:9  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+  20 |             temp.push({ t, factor, speed, xFactor, yFactor, zFactor, mx: 0, my: 0 });
+  21 |         }
+> 22 |         setParticles(temp);
+     |         ^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  23 |     }, [count]);
+  24 |
+  25 |     const dummy = useMemo(() => new THREE.Object3D(), []);  react-hooks/set-state-in-effect
+
+C:\Users\husam\react-student-portfolio-lab1\src\sections\Contact.jsx
+  45:18  error  'error' is defined but never used  no-unused-vars
+  88:42  error  'Icon' is defined but never used   no-unused-vars
+
+C:\Users\husam\react-student-portfolio-lab1\src\sections\Hero.jsx
+  126:38  error  'Icon' is defined but never used  no-unused-vars
+
+✖ 4 problems (4 errors, 0 warnings)
+
